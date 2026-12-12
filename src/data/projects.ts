@@ -16,9 +16,9 @@ export const projects: Project[] = [
     github: "https://github.com/Kamaiko/halterofit-showcase",
     tech: ["React Native", "Expo", "TypeScript", "WatermelonDB", "Supabase", "Zustand"],
     screenshots: [
-      "/images/projects/ExerciceID.webp",
-      "/images/projects/DayDetails.webp",
-      "/images/projects/ExerciceCategories.webp",
+      "/images/projects/halterofit-workout.webp",
+      "/images/projects/halterofit-home.webp",
+      "/images/projects/halterofit-exercise.webp",
     ],
     featured: true,
     wordmark: "/images/projects/halterofit-wordmark.png",
